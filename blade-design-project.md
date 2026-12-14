@@ -21,6 +21,8 @@ We chose 1250 RPM at a design wind speed of 5.21 m/s, the speed that carries the
 
 <p align="center">
 <img src="4272_blade_pic.jpg" alt="Printed rotor mounted in the wind tunnel" width="500">
+  <br>
+  <em>Printed rotor mounted in the wind tunnel</em>
 </p>
 
 In the wind tunnel, a magnetic-particle brake loaded the rotor. At each wind speed from 4 to 6 m/s we raised the brake current in steps from free spin to stall, recording rotor speed, wind speed and torque. We only increased the current, because the brake reads torque differently on the way down. From these sweeps we computed efficiency curves, interpolated power at 1250 RPM and weighted it by the wind distribution. The blades met every size, structural, speed and torque limit, but they produced about 40% of the predicted power: 0.85 W at the design point and 0.54–0.66 W on average. Efficiency rose about 60% as wind speed rose 39%, far more than the model expected. That points to lift loss at the blade's very low Reynolds number (about 26,000), which the airfoil data we used did not capture. A second test session on a degraded rig (a bent shaft and a different hub) gave 30–45% less power, which showed how much a consistent test setup matters.
